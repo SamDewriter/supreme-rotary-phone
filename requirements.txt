@@ -1,0 +1,7 @@
+pyspark==4.1.0
+google-cloud-storage
+google-cloud-bigquery
+pandas
+pyarrow
+numpy
+gcsfs
